@@ -2,7 +2,7 @@
 "$schema" = "https://cdn.posit.co/publisher/schemas/posit-publishing-record-schema-v3.json"
 server_type = "connect_cloud"
 server_url = "https://connect.posit.cloud"
-client_version = "2.13.34"
+client_version = "2.15.4"
 created_at = "2026-04-07T16:47:34-04:00"
 type = "r-shiny"
 configuration_name = "PBA3 Tools-HJG8"
@@ -10,8 +10,8 @@ id = "019c15fc-5025-6d7c-3432-6474a12c845c"
 dashboard_url = "https://connect.posit.cloud/conorotompkins/content/019c15fc-5025-6d7c-3432-6474a12c845c"
 direct_url = "https://019c15fc-5025-6d7c-3432-6474a12c845c.share.connect.posit.cloud"
 logs_url = "https://connect.posit.cloud/conorotompkins/content/019c15fc-5025-6d7c-3432-6474a12c845c/history"
-deployed_at = "2026-11-22T18:57:34.973Z"
-bundle_id = "01a2049e-9ae2-ac14-dc41-44ec931461f8"
+deployed_at = "2026-12-21T18:35:03.811Z"
+bundle_id = "01a299de-e194-478b-ee99-8eb984b4c3ee"
 files = [
     ".posit/publish/PBA3 Tools-HJG8.toml",
     ".posit/publish/deployments/deployment-KBVL.toml",
@@ -499,20 +499,21 @@ repository = "CRAN"
 
 [renv.packages.arrow]
 package = "arrow"
-version = "23.0.1.1"
+version = "26.0.1.1"
 source = "Repository"
 title = "Integration to 'Apache' 'Arrow'"
 "authors@r" = "c( person(\"Neal\", \"Richardson\", email = \"neal.p.richardson@gmail.com\", role = c(\"aut\")), person(\"Ian\", \"Cook\", email = \"ianmcook@gmail.com\", role = c(\"aut\")), person(\"Nic\", \"Crane\", email = \"thisisnic@gmail.com\", role = c(\"aut\")), person(\"Dewey\", \"Dunnington\", role = c(\"aut\"), email = \"dewey@fishandwhistle.net\", comment = c(ORCID = \"0000-0002-9415-4582\")), person(\"Romain\", \"Fran\\u00e7ois\", role = c(\"aut\"), comment = c(ORCID = \"0000-0002-2444-4226\")), person(\"Jonathan\", \"Keane\", email = \"jkeane@gmail.com\", role = c(\"aut\", \"cre\")), person(\"Bryce\", \"Mecum\", email = \"brycemecum@gmail.com\", role = c(\"aut\")), person(\"Drago\\u0219\", \"Moldovan-Gr\\u00fcnfeld\", email = \"dragos.mold@gmail.com\", role = c(\"aut\")), person(\"Jeroen\", \"Ooms\", email = \"jeroen@berkeley.edu\", role = c(\"aut\")), person(\"Jacob\", \"Wujciak-Jens\", email = \"jacob@wujciak.de\", role = c(\"aut\")), person(\"Javier\", \"Luraschi\", email = \"javier@rstudio.com\", role = c(\"ctb\")), person(\"Karl\", \"Dunkle Werner\", email = \"karldw@users.noreply.github.com\", role = c(\"ctb\"), comment = c(ORCID = \"0000-0003-0523-7309\")), person(\"Jeffrey\", \"Wong\", email = \"jeffreyw@netflix.com\", role = c(\"ctb\")), person(\"Apache Arrow\", email = \"dev@arrow.apache.org\", role = c(\"aut\", \"cph\")) )"
 description = "'Apache' 'Arrow' <https://arrow.apache.org/> is a cross-language development platform for in-memory data. It specifies a standardized language-independent columnar memory format for flat and hierarchical data, organized for efficient analytic operations on modern hardware. This package provides an interface to the 'Arrow C++' library."
 depends = [
-    "R (>= 4.1)",
+    "R (>= 4.2)",
 ]
 license = "Apache License (>= 2.0)"
+copyright = "See file inst/COPYRIGHTS"
 url = "https://github.com/apache/arrow/, https://arrow.apache.org/docs/r/"
 bug_reports = "https://github.com/apache/arrow/issues"
 encoding = "UTF-8"
 language = "en-US"
-system_requirements = "C++20; for AWS S3 support on Linux, libcurl and openssl (optional); cmake >= 3.26 (build-time only, and only for full source build)"
+system_requirements = "C++20; for AWS S3 support on Linux, libcurl and openssl, and libxml2 for Azure (optional); cmake >= 3.26 (build-time only, and only for full source build)"
 biarch = "true"
 imports = [
     "assertthat",
@@ -527,7 +528,6 @@ imports = [
     "utils",
     "vctrs",
 ]
-roxygen_note = "7.3.3"
 "config/testthat/edition" = "3"
 "config/build/bootstrap" = "TRUE"
 suggests = [
@@ -551,7 +551,7 @@ suggests = [
     "stringi",
     "stringr",
     "sys",
-    "testthat (>= 3.1.0)",
+    "testthat (>= 3.3.0)",
     "tibble",
     "tzdb",
     "withr",
@@ -559,7 +559,8 @@ suggests = [
 linking_to = [
     "cpp11 (>= 0.4.2)",
 ]
-collate = "'arrowExports.R' 'enums.R' 'arrow-object.R' 'type.R' 'array-data.R' 'arrow-datum.R' 'array.R' 'arrow-info.R' 'arrow-package.R' 'arrow-tabular.R' 'buffer.R' 'chunked-array.R' 'io.R' 'compression.R' 'scalar.R' 'compute.R' 'config.R' 'csv.R' 'dataset.R' 'dataset-factory.R' 'dataset-format.R' 'dataset-partition.R' 'dataset-scan.R' 'dataset-write.R' 'dictionary.R' 'dplyr-across.R' 'dplyr-arrange.R' 'dplyr-by.R' 'dplyr-collect.R' 'dplyr-count.R' 'dplyr-datetime-helpers.R' 'dplyr-distinct.R' 'dplyr-eval.R' 'dplyr-filter.R' 'dplyr-funcs-agg.R' 'dplyr-funcs-augmented.R' 'dplyr-funcs-conditional.R' 'dplyr-funcs-datetime.R' 'dplyr-funcs-doc.R' 'dplyr-funcs-math.R' 'dplyr-funcs-simple.R' 'dplyr-funcs-string.R' 'dplyr-funcs-type.R' 'expression.R' 'dplyr-funcs.R' 'dplyr-glimpse.R' 'dplyr-group-by.R' 'dplyr-join.R' 'dplyr-mutate.R' 'dplyr-select.R' 'dplyr-slice.R' 'dplyr-summarize.R' 'dplyr-union.R' 'record-batch.R' 'table.R' 'dplyr.R' 'duckdb.R' 'extension.R' 'feather.R' 'field.R' 'filesystem.R' 'flight.R' 'install-arrow.R' 'ipc-stream.R' 'json.R' 'memory-pool.R' 'message.R' 'metadata.R' 'parquet.R' 'python.R' 'query-engine.R' 'record-batch-reader.R' 'record-batch-writer.R' 'reexports-bit64.R' 'reexports-tidyselect.R' 'schema.R' 'udf.R' 'util.R'"
+collate = "'arrowExports.R' 'enums.R' 'arrow-object.R' 'type.R' 'array-data.R' 'arrow-datum.R' 'array.R' 'arrow-info.R' 'arrow-package.R' 'arrow-tabular.R' 'buffer.R' 'chunked-array.R' 'io.R' 'compression.R' 'scalar.R' 'compute.R' 'config.R' 'csv.R' 'dataset.R' 'dataset-factory.R' 'dataset-format.R' 'dataset-partition.R' 'dataset-scan.R' 'dataset-write.R' 'dictionary.R' 'dplyr-across.R' 'dplyr-arrange.R' 'dplyr-by.R' 'dplyr-collect.R' 'dplyr-count.R' 'dplyr-datetime-helpers.R' 'dplyr-distinct.R' 'dplyr-eval.R' 'dplyr-filter.R' 'dplyr-funcs-agg.R' 'dplyr-funcs-augmented.R' 'dplyr-funcs-conditional.R' 'dplyr-funcs-datetime.R' 'dplyr-funcs-doc.R' 'dplyr-funcs-math.R' 'dplyr-funcs-simple.R' 'dplyr-funcs-string.R' 'dplyr-funcs-type.R' 'expression.R' 'dplyr-funcs.R' 'dplyr-glimpse.R' 'dplyr-group-by.R' 'dplyr-join.R' 'dplyr-mutate.R' 'dplyr-select.R' 'dplyr-slice.R' 'dplyr-summarize.R' 'dplyr-union.R' 'record-batch.R' 'table.R' 'dplyr.R' 'duckdb.R' 'extension.R' 'feather.R' 'field.R' 'filesystem.R' 'flight.R' 'install-arrow.R' 'ipc-stream.R' 'json.R' 'memory-pool.R' 'message.R' 'metadata.R' 'parquet.R' 'python.R' 'query-engine.R' 'record-batch-reader.R' 'record-batch-writer.R' 'reexports-tidyselect.R' 'schema.R' 'udf.R' 'util.R'"
+"config/roxygen2/version" = "8.1.0"
 needs_compilation = "yes"
 author = "Neal Richardson [aut], Ian Cook [aut], Nic Crane [aut], Dewey Dunnington [aut] (ORCID: <https://orcid.org/0000-0002-9415-4582>), Romain François [aut] (ORCID: <https://orcid.org/0000-0002-2444-4226>), Jonathan Keane [aut, cre], Bryce Mecum [aut], Dragoș Moldovan-Grünfeld [aut], Jeroen Ooms [aut], Jacob Wujciak-Jens [aut], Javier Luraschi [ctb], Karl Dunkle Werner [ctb] (ORCID: <https://orcid.org/0000-0003-0523-7309>), Jeffrey Wong [ctb], Apache Arrow [aut, cph]"
 maintainer = "Jonathan Keane <jkeane@gmail.com>"
@@ -614,7 +615,7 @@ repository = "CRAN"
 
 [renv.packages.auk]
 package = "auk"
-version = "0.9.1"
+version = "0.10.0"
 source = "Repository"
 title = "eBird Data Extraction and Processing in R"
 "authors@r" = "c(person(given = \"Matthew\", family = \"Strimas-Mackey\", role = c(\"aut\", \"cre\"), email = \"mes335@cornell.edu\", comment = c(ORCID = \"0000-0001-8929-7776\")), person(given = \"Eliot\", family = \"Miller\", role = \"aut\"), person(given = \"Wesley\", family = \"Hochachka\", role = \"aut\"), person(given = \"Cornell Lab of Ornithology\", role = \"cph\"))"
@@ -629,8 +630,7 @@ imports = [
     "assertthat",
     "countrycode (>= 1.0.0)",
     "dplyr (>= 0.7.8)",
-    "httr",
-    "magrittr",
+    "httr2",
     "readr (>= 2.0.0)",
     "rlang (>= 0.3.0)",
     "stringi",
@@ -649,7 +649,7 @@ suggests = [
 vignette_builder = "knitr"
 encoding = "UTF-8"
 lazy_data = "true"
-roxygen_note = "7.3.3"
+"config/roxygen2/version" = "8.0.0"
 needs_compilation = "no"
 author = "Matthew Strimas-Mackey [aut, cre] (ORCID: <https://orcid.org/0000-0001-8929-7776>), Eliot Miller [aut], Wesley Hochachka [aut], Cornell Lab of Ornithology [cph]"
 maintainer = "Matthew Strimas-Mackey <mes335@cornell.edu>"
@@ -2308,14 +2308,13 @@ repository = "CRAN"
 
 [renv.packages.geoarrow]
 package = "geoarrow"
-version = "0.4.2"
+version = "0.4.4"
 source = "Repository"
 title = "Extension Types for Spatial Data for Use with 'Arrow'"
 "authors@r" = "c( person(given = \"Dewey\", family = \"Dunnington\", role = c(\"aut\", \"cre\"), email = \"dewey@dunnington.ca\", comment = c(ORCID = \"0000-0002-9415-4582\")), person(given = \"Anthony\", family = \"North\", email = \"anthony.jl.north@gmail.com\", role = c(\"ctb\")), person(\"Apache Software Foundation\", email = \"dev@arrow.apache.org\", role = c(\"cph\")), person(\"Ulf\", \"Adams\", role = \"cph\"), person(\"Daniel\", \"Lemire\", role = \"cph\"), person(\"Joao Paulo\", \"Magalhaes\", role = \"cph\") )"
 description = "Provides extension types and conversions to between R-native object types and 'Arrow' columnar types. This includes integration among the 'arrow', 'nanoarrow', 'sf', and 'wk' packages such that spatial metadata is preserved wherever possible. Extension type implementations ensure first-class geometry data type support in the 'arrow' and 'nanoarrow' packages."
 license = "Apache License (>= 2)"
 encoding = "UTF-8"
-roxygen_note = "7.3.3"
 imports = [
     "nanoarrow (>= 0.5.0)",
     "wk (>= 0.9.0)",
@@ -2336,6 +2335,7 @@ suggests = [
     "testthat (>= 3.0.0)",
 ]
 system_requirements = "C++17"
+"config/roxygen2/version" = "8.0.0"
 needs_compilation = "yes"
 author = "Dewey Dunnington [aut, cre] (ORCID: <https://orcid.org/0000-0002-9415-4582>), Anthony North [ctb], Apache Software Foundation [cph], Ulf Adams [cph], Daniel Lemire [cph], Joao Paulo Magalhaes [cph]"
 maintainer = "Dewey Dunnington <dewey@dunnington.ca>"
@@ -3005,6 +3005,66 @@ encoding = "UTF-8"
 roxygen_note = "7.3.3"
 needs_compilation = "no"
 author = "Hadley Wickham [aut, cre], Posit Software, PBC [cph, fnd]"
+maintainer = "Hadley Wickham <hadley@posit.co>"
+repository = "CRAN"
+
+[renv.packages.httr2]
+package = "httr2"
+version = "1.2.2"
+source = "Repository"
+title = "Perform HTTP Requests and Process the Responses"
+"authors@r" = "c( person(\"Hadley\", \"Wickham\", , \"hadley@posit.co\", role = c(\"aut\", \"cre\")), person(\"Posit Software, PBC\", role = c(\"cph\", \"fnd\")), person(\"Maximilian\", \"Girlich\", role = \"ctb\") )"
+description = "Tools for creating and modifying HTTP requests, then performing them and processing the results. 'httr2' is a modern re-imagining of 'httr' that uses a pipe-based interface and solves more of the problems that API wrapping packages face."
+license = "MIT + file LICENSE"
+url = "https://httr2.r-lib.org, https://github.com/r-lib/httr2"
+bug_reports = "https://github.com/r-lib/httr2/issues"
+depends = [
+    "R (>= 4.1)",
+]
+imports = [
+    "cli (>= 3.0.0)",
+    "curl (>= 6.4.0)",
+    "glue",
+    "lifecycle",
+    "magrittr",
+    "openssl",
+    "R6",
+    "rappdirs",
+    "rlang (>= 1.1.0)",
+    "vctrs (>= 0.6.3)",
+    "withr",
+]
+suggests = [
+    "askpass",
+    "bench",
+    "clipr",
+    "covr",
+    "docopt",
+    "httpuv",
+    "jose",
+    "jsonlite",
+    "knitr",
+    "later (>= 1.4.0)",
+    "nanonext",
+    "otel (>= 0.2.0)",
+    "otelsdk (>= 0.2.0)",
+    "paws.common (>= 0.8.0)",
+    "promises",
+    "rmarkdown",
+    "testthat (>= 3.1.8)",
+    "tibble",
+    "webfakes (>= 1.4.0)",
+    "xml2",
+]
+vignette_builder = "knitr"
+"config/needs/website" = "tidyverse/tidytemplate"
+"config/testthat/edition" = "3"
+"config/testthat/parallel" = "true"
+"config/testthat/start-first" = "resp-stream, req-perform"
+encoding = "UTF-8"
+roxygen_note = "7.3.3"
+needs_compilation = "no"
+author = "Hadley Wickham [aut, cre], Posit Software, PBC [cph, fnd], Maximilian Girlich [ctb]"
 maintainer = "Hadley Wickham <hadley@posit.co>"
 repository = "CRAN"
 
@@ -3778,14 +3838,13 @@ repository = "CRAN"
 
 [renv.packages.nanoarrow]
 package = "nanoarrow"
-version = "0.8.0"
+version = "0.10.0"
 source = "Repository"
 title = "Interface to the 'nanoarrow' 'C' Library"
 "authors@r" = "c( person(given = \"Dewey\", family = \"Dunnington\", role = c(\"aut\", \"cre\"), email = \"dewey@dunnington.ca\", comment = c(ORCID = \"0000-0002-9415-4582\")), person(\"Apache Arrow\", email = \"dev@arrow.apache.org\", role = c(\"aut\", \"cph\")), person(\"Apache Software Foundation\", email = \"dev@arrow.apache.org\", role = c(\"cph\")) )"
 description = "Provides an 'R' interface to the 'nanoarrow' 'C' library and the 'Apache Arrow' application binary interface. Functions to import and export 'ArrowArray', 'ArrowSchema', and 'ArrowArrayStream' 'C' structures to and from 'R' objects are provided alongside helpers to facilitate zero-copy data transfer among 'R' bindings to libraries implementing the 'Arrow' 'C' data interface."
 license = "Apache License (>= 2)"
 encoding = "UTF-8"
-roxygen_note = "7.3.3"
 url = "https://arrow.apache.org/nanoarrow/latest/r/, https://github.com/apache/arrow-nanoarrow"
 bug_reports = "https://github.com/apache/arrow-nanoarrow/issues"
 suggests = [
@@ -3802,9 +3861,10 @@ suggests = [
     "vctrs",
     "withr",
 ]
-system_requirements = "libzstd (optional)"
+system_requirements = "libzstd (optional), liblz4 (optional)"
 "config/testthat/edition" = "3"
 "config/build/bootstrap" = "TRUE"
+"config/roxygen2/version" = "8.0.0"
 needs_compilation = "yes"
 author = "Dewey Dunnington [aut, cre] (ORCID: <https://orcid.org/0000-0002-9415-4582>), Apache Arrow [aut, cph], Apache Software Foundation [cph]"
 maintainer = "Dewey Dunnington <dewey@dunnington.ca>"
